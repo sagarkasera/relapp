@@ -1,0 +1,25 @@
+{
+  "name": "reel-app-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.845.0",
+    "@aws-sdk/s3-request-presigner": "^3.845.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "bcryptjs": "^3.0.2",
+    "mongoose": "^8.16.4",
+    "multer": "^2.0.2"
+  }
+}
